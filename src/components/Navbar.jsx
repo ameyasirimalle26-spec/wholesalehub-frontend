@@ -41,6 +41,12 @@ export default function Navbar() {
             </>
           )}
 
+          {user?.role === 'ADMIN' && (
+            <Link to="/admin/dashboard" className="text-inkSoft hover:text-ink">
+              Admin Console
+            </Link>
+          )}
+
           {user ? (
             <div className="flex items-center gap-3 pl-4 border-l border-hairline">
               <span className="text-xs font-mono text-inkSoft">

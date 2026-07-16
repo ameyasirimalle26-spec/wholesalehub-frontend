@@ -7,6 +7,7 @@ import Signup from './pages/Signup'
 import MyInquiries from './pages/MyInquiries'
 import MyOrders from './pages/MyOrders'
 import SellerDashboard from './pages/seller/SellerDashboard'
+import AdminDashboard from './pages/admin/AdminDashboard'
 
 export default function App() {
   return (
@@ -20,6 +21,7 @@ export default function App() {
         <Route path="/my-inquiries" element={<MyInquiries />} />
         <Route path="/my-orders" element={<MyOrders />} />
         <Route path="/seller/dashboard" element={<SellerDashboard />} />
+        <Route path="/admin/dashboard" element={<AdminDashboard />} />
       </Routes>
     </div>
   )
