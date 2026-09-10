@@ -8,11 +8,13 @@ import MyInquiries from './pages/MyInquiries'
 import MyOrders from './pages/MyOrders'
 import SellerDashboard from './pages/seller/SellerDashboard'
 import AdminDashboard from './pages/admin/AdminDashboard'
+import Global3DGuide from './components/Global3DGuide'
 
 export default function App() {
   return (
     <div className="min-h-screen bg-paper font-body">
       <Navbar />
+      <div className="site-content">
       <Routes>
         <Route path="/" element={<Browse />} />
         <Route path="/products/:id" element={<ProductDetail />} />
@@ -23,6 +25,8 @@ export default function App() {
         <Route path="/seller/dashboard" element={<SellerDashboard />} />
         <Route path="/admin/dashboard" element={<AdminDashboard />} />
       </Routes>
+      </div>
+      <Global3DGuide />
     </div>
   )
 }
